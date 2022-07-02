@@ -26,5 +26,5 @@
 
 
 
-[네이밍 규칙 참고](https://shlee0882.tistory.com/129}
+[네이밍 규칙 참고](https://shlee0882.tistory.com/129)
 
