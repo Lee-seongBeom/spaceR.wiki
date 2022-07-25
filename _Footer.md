@@ -17,3 +17,6 @@
 * Server : AWS
 ### 개발 도구
 html, CSS, JS, JQuery, lombok ...
+
+디자인 참고 사이트
+야놀자, 에어비앤비
